@@ -1,0 +1,103 @@
+import type { Chapter } from '@/types'
+
+// 12 个主题章节 - 参照雅思词汇真经分类
+export const chapters: Chapter[] = [
+  {
+    id: 'nature',
+    name: '自然地理',
+    nameEN: 'Nature & Geography',
+    icon: 'Mountain',
+    color: '#5C8D5C',
+    description: '山川河流、气候地貌、环境保护',
+  },
+  {
+    id: 'plants',
+    name: '植物世界',
+    nameEN: 'Plants',
+    icon: 'TreePine',
+    color: '#7DAD7D',
+    description: '花草树木、植被生态、农业作物',
+  },
+  {
+    id: 'animals',
+    name: '动物天地',
+    nameEN: 'Animals',
+    icon: 'Bird',
+    color: '#B68634',
+    description: '野生动物、家禽家畜、行为习性',
+  },
+  {
+    id: 'people',
+    name: '人物描述',
+    nameEN: 'People',
+    icon: 'User',
+    color: '#C94B4B',
+    description: '外貌特征、身份关系、社会角色',
+  },
+  {
+    id: 'actions',
+    name: '动作行为',
+    nameEN: 'Actions',
+    icon: 'Footprints',
+    color: '#D4A24C',
+    description: '日常活动、运动姿态、行为举止',
+  },
+  {
+    id: 'personality',
+    name: '性格特征',
+    nameEN: 'Personality',
+    icon: 'Sparkles',
+    color: '#7B6FBE',
+    description: '性格品质、态度方式、思维模式',
+  },
+  {
+    id: 'emotion',
+    name: '情感心理',
+    nameEN: 'Emotion',
+    icon: 'Heart',
+    color: '#E26B6B',
+    description: '喜怒哀乐、心理状态、人际情感',
+  },
+  {
+    id: 'culture',
+    name: '文化教育',
+    nameEN: 'Culture & Education',
+    icon: 'GraduationCap',
+    color: '#5B7A99',
+    description: '文学艺术、学术研究、教育制度',
+  },
+  {
+    id: 'health',
+    name: '健康医疗',
+    nameEN: 'Health & Medicine',
+    icon: 'Stethoscope',
+    color: '#5C8D5C',
+    description: '身体健康、医疗保健、疾病治疗',
+  },
+  {
+    id: 'society',
+    name: '社会经济',
+    nameEN: 'Society & Economy',
+    icon: 'Landmark',
+    color: '#B68634',
+    description: '政治法律、商业金融、社会现象',
+  },
+  {
+    id: 'technology',
+    name: '科技发展',
+    nameEN: 'Technology',
+    icon: 'Cpu',
+    color: '#5B7A99',
+    description: '信息技术、通信网络、科技创新',
+  },
+  {
+    id: 'daily',
+    name: '日常生活',
+    nameEN: 'Daily Life',
+    icon: 'Coffee',
+    color: '#C94B4B',
+    description: '饮食起居、休闲娱乐、生活用品',
+  },
+]
+
+export const getChapter = (id: string) => chapters.find(c => c.id === id)
